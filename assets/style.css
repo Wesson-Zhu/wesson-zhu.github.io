@@ -1,0 +1,677 @@
+/* Newsreader via Google Fonts
+Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+
+@font-face {
+  font-family: 'Newsreader';
+  font-style: normal;
+  font-weight: 400 500;
+  font-display: swap;
+  src: url("fonts/newsreader.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Inter via Google Fonts
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 650;
+  font-display: swap;
+  src: url("fonts/inter.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* IBM Plex Mono via Google Fonts
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex"
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+This license is copied below, and is also available with a FAQ at: http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face {
+  font-family: 'IBM Plex Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("fonts/ibm-plex-mono.woff2") format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* Noto Serif SC via Google Fonts
+Copyright 2012 Google Inc. All Rights Reserved.
+
+This Font Software is licensed under the SIL Open Font License,
+Version 1.1.
+
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font
+creation efforts of academic and linguistic communities, and to
+provide a free and open framework in which fonts may be shared and
+improved in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply to
+any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software
+components as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to,
+deleting, or substituting -- in part or in whole -- any of the
+components of the Original Version, by changing formats or by porting
+the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed,
+modify, redistribute, and sell modified and unmodified copies of the
+Font Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components, in
+Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the
+corresponding Copyright Holder. This restriction only applies to the
+primary font name as presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created using
+the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+*/
+@font-face {
+  font-family: 'Noto Serif SC';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("fonts/noto-serif-sc.woff2") format('woff2');
+  unicode-range: U+4e2a, U+4eba, U+4ecb, U+4ee3, U+51b5, U+5386, U+53d1, U+5411, U+544a, U+5b66, U+5bfc, U+5e08, U+6210, U+62a5, U+6559, U+6587, U+65b9, U+672f, U+6731, U+679c, U+76ee, U+7814, U+7a76, U+7b80, U+7ecf, U+80b2, U+8363, U+8868, U+8a89, U+8bba, U+8f69, U+8fd1, U+9879;
+}
+
+:root{
+ --ink:#18181b;--body:#3f3f46;--soft:#676771;
+ --primary:#9e3342;--paper:#fff;--ground:#f8f9fa;
+ --line:#e6e6ea;--rule:#ededf0;--wash:#f4f4f5;
+ --mono:"IBM Plex Mono",Consolas,Menlo,monospace;
+ --serif:"Newsreader",Georgia,"Noto Serif SC","Songti SC","STSong",serif;
+ --sans:"Inter","PingFang SC","Microsoft YaHei",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-padding-top:32px;-webkit-text-size-adjust:100%;background:var(--ground);font:400 15px/1.65 var(--sans);color:var(--body);-webkit-font-smoothing:antialiased}
+body,h1,h2,h3,p,ol,ul{margin:0;padding:0}
+b,strong,h1,h2,h3{color:var(--ink);font-weight:600}
+a,button{touch-action:manipulation;cursor:pointer;color:var(--primary);text-decoration:none;transition:color .17s,background-color .17s,transform .17s}
+button{border:none;background:none;padding:0;font:inherit;text-align:inherit}
+button:active{transform:translateY(1px)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:4px;border-radius:3px}
+.skip{position:fixed;z-index:4;left:15px;top:-80px;background:var(--paper);padding:10px 15px}
+.skip:focus{top:10px}
+.frame{width:min(1120px,calc(100% - 76px));margin:auto;padding:42px 0 68px;display:grid;grid-template-columns:268px minmax(0,1fr);align-items:start;gap:38px}
+.identity,main{background:var(--paper);border:1px solid var(--line);border-radius:15px}
+.identity{position:sticky;top:42px;text-align:center;padding:34px 20px 20px;color:var(--soft)}
+.portrait{width:116px;aspect-ratio:1;margin:0 auto 23px;overflow:hidden;border-radius:50%;background:var(--wash);outline:1px solid #18181b18;outline-offset:-1px}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(1.72);transform-origin:30% 2%;transition:transform .28s ease}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .portrait:hover img{transform:scale(1.77)}
+}
+.identity h1{font:500 37px/1.13 var(--serif);letter-spacing:-.04em;white-space:nowrap}
+.identity h1 span{display:block;font:600 22px/1.28 var(--serif);letter-spacing:.07em;margin:6px 0 0}
+.role{margin:12px 0 0;color:var(--body);font-size:14px}
+.affiliation{margin-top:13px;font-size:14px;line-height:1.75}
+.affiliation>span{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:top}
+.affiliation>span>span{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.affiliation img{opacity:.93}
+.emails{display:flex;flex-direction:column;align-items:center;margin-top:14px;font:500 12.5px/2 var(--mono)}
+.emails a{color:var(--body);white-space:nowrap}
+.cvbody .emails{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:0 22px;margin:6px 0 3px}
+.social,.cv-links{display:flex;justify-content:center;align-items:center;gap:14px;font-weight:500;font-size:13px;margin:17px 0 8px}
+.social a,.social button,.cv-links a{line-height:2.3;white-space:nowrap}
+.social a span,.cv-links a span{font:14px/1 Arial,sans-serif;display:inline-block;transition:transform .16s}
+.social a:hover span,.cv-links a:hover span{transform:translate(2px,-2px)}
+.visitor-map{grid-column:1/-1;margin:11px 0 0;padding-top:13px;border-top:1px solid var(--rule);text-align:center}
+.visitor-map figcaption{font-size:12px;line-height:1.5;color:var(--soft)}
+.visitor-map svg{display:block;width:min(200px,100%);height:auto;margin:9px auto 0;color:var(--primary)}
+main{min-width:0;padding:37px 39px 33px}
+.bio{text-wrap:pretty}
+.beyond p{text-wrap:balance}
+.beyond p :is(span,strong){white-space:nowrap}
+.bio p+p{margin-top:13px}
+.interests{margin:9px 0 0;padding-inline-start:1.15em}
+.interests li{padding-inline-start:.18em}
+.interests li+li{margin-top:6px}
+.interests li::marker{font-size:.8em;color:var(--soft)}
+.collaboration{margin-top:15px;text-wrap:balance}
+.part{margin-top:36px}
+.part h2{font:500 27px/1.18 var(--serif);letter-spacing:-.028em;display:flex;align-items:center;gap:18px;margin-bottom:18px}
+.part h2::after{content:"";height:1px;background:var(--line);flex:1;transform:translateY(-2px)}
+.news ul{display:grid;row-gap:8px;list-style:none;font-size:14.5px}
+.news li{display:grid;grid-template-columns:max-content minmax(0,1fr);column-gap:22px;align-items:baseline;text-wrap:balance}
+.news time{min-width:10ch;white-space:nowrap;font:500 13px/1.5 var(--mono);color:var(--primary)}
+.news strong{white-space:nowrap}
+.paper{display:grid;grid-template-columns:102px minmax(0,1fr);align-items:start;gap:20px;break-inside:avoid}
+.paper+.paper{border-top:1px solid var(--rule);margin-top:15px;padding-top:20px}
+.paper-venue{justify-self:center;white-space:nowrap;background:var(--wash);padding:4px 10px;border-radius:4px;font:500 12px/1.45 var(--mono)}
+.paper h3{font-size:16.5px;line-height:1.45;letter-spacing:-.015em;text-wrap:balance}
+.paper h3 a{color:var(--ink)}
+.paper h3 a:hover{color:var(--primary)}
+.paper-authors{margin-top:7px;font-size:14px;line-height:1.65;text-wrap:pretty}
+.paper-authors>*{white-space:nowrap}
+.paper-authors strong{color:var(--primary)}
+.paper-actions{display:flex;flex-wrap:wrap;align-items:center;gap:0 19px;margin-top:4px;font-size:13px;font-weight:500}
+.paper-actions :is(a,button){display:inline-flex;align-items:center;gap:4px;min-height:32px}
+.paper-actions a span{font:14px Arial,sans-serif}
+.paper-actions button::after{content:"+";font-size:14px;font-weight:400}
+.paper-actions button[aria-expanded=true]::after{content:"−"}
+.paper-actions button:hover,.paper-actions button[aria-expanded=true],.citation-tools button:hover{color:var(--ink)}
+.method{display:block;width:100%;margin:12px 0 6px;cursor:zoom-in}
+.method img{display:block;width:100%;height:auto}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .method img{transition:transform .2s ease}
+ .method:hover img{transform:scale(1.015)}
+}
+.paper-extra{margin-top:7px;padding:14px 16px;background:var(--ground);border-radius:7px;font-size:14px;line-height:1.72}
+.citation-tools{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:12px;color:var(--soft)}
+.citation-tools button{font-weight:600}
+.paper-extra pre{font:500 12px/1.65 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;margin:8px 0 0}
+@media(prefers-reduced-motion:no-preference){.paper-extra:not([hidden]){animation:enter .18s ease-out}}
+@media(max-width:680px){
+ .paper{display:block}
+ .paper-venue{display:inline-block;margin:0 0 9px}
+ .paper h3{font-size:16px}
+ .paper-actions{column-gap:12px}
+ .paper-actions :is(a,button),.citation-tools button{min-height:44px}
+ .paper-extra{padding:12px}
+}
+@media(max-width:379px){
+ .paper-actions:has(>a:nth-child(4)){display:grid;grid-template-columns:repeat(3,max-content);column-gap:18px}
+}
+@media print{
+ .paper-extra,.paper-actions button,.method{display:none}
+ .paper{grid-template-columns:28mm minmax(0,1fr);gap:5mm}
+ .paper-actions{font-size:9pt}
+ .paper-actions a{min-height:0}
+ .part{margin-top:24px}
+}
+.entries{list-style:none}
+.entries li{padding:19px 0}
+.entries li+li{border-top:1px solid var(--rule)}
+.entries li:first-child{padding-top:0}
+.entries li:last-child{padding-bottom:0}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.row h3{font-size:16px;font-weight:600;line-height:1.45;letter-spacing:-.018em;text-wrap:balance}
+.date{font:500 12px/1.55 var(--mono);color:var(--soft);white-space:nowrap}
+.entries p{font-size:14.5px;line-height:1.6;margin:5px 0 3px;text-wrap:pretty}
+.detail{font-size:13.5px;line-height:1.7;color:var(--soft);text-wrap:pretty}
+.detail a{color:inherit;text-decoration:underline;text-decoration-color:#ceced2;text-underline-offset:3px}
+.bio a,.bio p:first-child strong{white-space:nowrap}
+a,.social button{
+ background-image:linear-gradient(currentColor,currentColor);background-position:0 96%;background-size:0 1px;background-repeat:no-repeat;
+ transition:background-size .19s ease,color .16s ease
+}
+a:hover,.social button:hover{color:var(--primary);background-size:100% 1px}
+.detail a:hover{text-decoration-color:var(--primary);background-size:0}
+dialog{border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 60px #0c142729;padding:0;width:min(740px,92vw);max-width:none;max-height:88dvh;background:var(--paper);color:var(--body);overscroll-behavior:contain}
+dialog::backdrop{background:#09102166}
+body:has(dialog[open]){overflow:hidden}
+#figure-viewer{width:min(1340px,94vw);max-height:92dvh;overflow:hidden}
+.figure-bar{display:flex;align-items:center;padding:4px 6px 4px 20px;gap:10px;border-bottom:1px solid var(--rule)}
+.figure-bar h2{font-size:15px;letter-spacing:-.015em;margin-right:auto}
+.figure-bar button{min-height:44px;min-width:44px;text-align:center;font-size:14px}
+.figure-bar button:hover{color:var(--ink)}
+.figure-bar [data-dismiss]{font-size:25px;color:var(--body)}
+#figure-window{padding:clamp(10px,1.6vw,22px);overflow:auto;max-height:calc(92dvh - 56px);overscroll-behavior:contain}
+#figure-window:focus-visible{outline-offset:-3px}
+#figure-window img{display:block;width:100%;max-height:calc(92dvh - 104px);object-fit:contain;cursor:zoom-in}
+#figure-window.enlarged img{width:auto;max-height:none;cursor:zoom-out}
+@media(max-width:680px){
+ #figure-window.enlarged img{width:min(1320px,265%)}
+ #figure-window.enlarged img[data-method="SWS"]{width:min(1320px,225%)}
+}
+.cvbar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 21px 8px 30px;z-index:1}
+.cvbar button{min-height:44px}
+.cvbar button:last-child{font-size:25px;color:var(--ink);min-width:44px;text-align:center}
+.cvbody{padding:32px 36px}
+#cvtitle{font:500 34px/1.25 var(--serif);letter-spacing:-.035em}
+#cvtitle span{font-size:21px;font-weight:600;letter-spacing:.04em;margin-left:7px}
+.cv-links{justify-content:flex-start;margin:0 0 15px}
+@keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){.frame{animation:enter .38s ease-out}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media(max-width:1150px){
+ .frame{width:calc(100% - 44px);grid-template-columns:240px minmax(0,1fr);gap:24px;padding-top:25px}
+ .identity{top:25px;padding:24px 15px 15px}
+ .identity h1{font-size:34px}
+ .social{gap:10px;font-size:12.5px}
+ main{padding:27px 28px}
+}
+@media(max-height:740px){.identity{position:static}}
+@media(max-width:860px){
+ .frame{display:block;width:calc(100% - 36px);max-width:760px;padding-top:20px}
+ .identity{position:static;margin-bottom:19px;padding:24px;display:grid;grid-template-columns:96px minmax(0,1fr) auto;column-gap:21px;align-items:center;text-align:left}
+ .portrait{width:96px;margin:0;grid-area:1/1/3/2}
+ .name{grid-area:1/2}
+ .identity h1{font-size:31px}
+ .identity h1 span{display:inline;margin-left:6px;font-size:18px}
+ .role{margin-top:6px}
+ .social{grid-area:1/3;justify-content:flex-end;margin:0}
+ .social button,.social a{min-height:44px;display:flex;align-items:center;justify-content:center;gap:4px}
+ .affiliation{grid-area:2/2;margin:0;line-height:1.6;font-size:13px}
+ .identity .emails{grid-area:3/2/4/4;align-items:flex-start;margin-top:9px;flex-direction:row;flex-wrap:wrap;gap:0 18px}
+ .visitor-map{margin-top:24px;padding-top:20px}
+ main{padding:28px}
+}
+@media(max-width:680px){
+ .frame{width:calc(100% - 24px);padding:14px 0 24px}
+ .identity,main{border-radius:12px}
+ .identity{padding:21px 18px 10px;grid-template-columns:80px minmax(0,1fr);column-gap:17px;margin-bottom:14px}
+ .portrait{width:80px;grid-area:1/1/2/2}
+ .name{grid-area:1/2}
+ .identity h1{font-size:30px;line-height:1.15}
+ .identity h1 span{display:block;margin:3px 0 0;font-size:17px}
+ .role{font-size:13px;margin-top:6px}
+ .affiliation{grid-area:2/1/3/3;margin:13px 0 5px;line-height:1.6;font-size:12.7px}
+ .affiliation>span{display:flex;flex-flow:row wrap;gap:2px 15px}
+ .affiliation>span>span{gap:6px}
+ .identity .emails{grid-area:3/1/4/3;flex-direction:column;margin:1px 0 4px;line-height:2.25}
+ .social{grid-area:4/1/5/3;justify-content:flex-start;gap:18px;align-self:center}
+ .social button{min-width:32px}
+ .visitor-map svg{width:178px;margin-top:6px}
+ main{padding:24px 20px}
+ .bio,.beyond p,.news ul{font-size:14px}
+ .news li{column-gap:12px}
+ .news time{font-size:12px}
+ .part{margin-top:27px}
+ .part h2{font-size:25px;gap:12px;margin-bottom:16px}
+ .row{display:block}
+ .row h3{font-size:15.5px;text-wrap:pretty}
+ .date{display:block;margin:4px 0;font-size:12px}
+ .entries li{padding:16px 0}
+ .entries p,.detail{font-size:14px}
+ .cvbody{padding:22px}
+ .cvbar{padding:8px 12px 8px 21px}
+ #cvtitle{font-size:29px}
+}
+@media(max-width:370px){
+ .identity{grid-template-columns:62px minmax(0,1fr);column-gap:12px;padding-inline:14px}
+ .portrait{width:62px}
+ .identity h1{font-size:27px}
+ main{padding:20px 16px}
+ #cvtitle span{display:block;margin:3px 0}
+}
+@page{size:A4;margin:13mm 15mm}
+@media print{
+ body,html{background:white;overflow:visible!important}
+ .frame{width:100%;display:block;padding:0}
+ .identity,main{border:0;position:static;padding:0;box-shadow:none}
+ .portrait,.social button,.visitor-map,.news,.beyond,.cvbar,.skip{display:none}
+ body:has(dialog[open]) .frame{display:none}
+ dialog[open]{position:static;display:block;inset:auto;width:auto;max-height:none;box-shadow:none;margin:0;overflow:visible;border:none}
+ dialog::backdrop{display:none}
+ .cvbody{padding:0;font-size:10pt;line-height:1.48}
+ .cvbody .emails{margin:2px 0}
+ .cvbody .cv-links{margin-bottom:6px}
+ .cvbody .cv-links a{line-height:1.75}
+ .cvbody .bio p+p{margin-top:7px}
+ .cvbody .interests{margin-top:5px}
+ .cvbody .interests li+li{margin-top:3px}
+ .cvbody .part{margin-top:18px}
+ .cvbody .part h2{font-size:21px;margin-bottom:11px}
+ .cvbody .paper h3,.cvbody .row h3{font-size:14px}
+ .cvbody .paper-authors,.cvbody .entries p,.cvbody .entries .detail{font-size:12.5px;line-height:1.5}
+ .cvbody .paper+.paper{margin-top:9px;padding-top:11px}
+ .cvbody .entries li:not(:first-child){padding-top:11px}
+ .cvbody .entries li:not(:last-child){padding-bottom:11px}
+ .entries li{break-inside:avoid}
+}
+.entries li{display:grid;grid-template-columns:102px minmax(0,1fr);gap:20px;align-items:center}
+.crests{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+.mark{display:block;width:52px;aspect-ratio:1}
+.mark img{display:block;width:100%;height:auto}
+.crests .seu:not(:only-child){width:45px}
+.mark.monash{aspect-ratio:1024/312;width:102px}
+.mark.jlu{border-radius:50%;overflow:hidden}
+.mark.jlu img{transform:translate(-1%,-.7%) scale(1.096)}
+@media screen and (max-width:680px){
+ .entries li{grid-template-columns:minmax(0,1fr) auto;gap:0 12px}
+ .study{display:contents}
+ .row{grid-column:1;grid-row:1}
+ .crests{grid-column:2;grid-row:1;justify-self:end;gap:6px}
+ .mark{width:42px}
+ .study p,.study .detail{grid-column:1/-1}
+ .entries li:first-child .crests{grid-row:1/3}
+ .entries li:first-child .study p{grid-column:1;grid-row:2}
+ .crests .seu:not(:only-child){width:38px}
+ .entries li:first-child .detail{margin-top:3px}
+}
+@media screen and (max-width:370px){
+ .entries li:first-child .study p{grid-column:1/-1;grid-row:2}
+ .entries li:first-child .crests{grid-row:1}
+}
+@media print{
+ .entries li{grid-template-columns:28mm minmax(0,1fr);gap:5mm}
+}
