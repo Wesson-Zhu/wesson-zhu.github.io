@@ -476,7 +476,6 @@ main{min-width:0;padding:37px 39px 33px}
 .paper+.paper{border-top:1px solid var(--rule);margin-top:15px;padding-top:20px}
 .paper-venue{justify-self:center;white-space:nowrap;background:var(--wash);padding:4px 10px;border-radius:4px;font:500 12px/1.45 var(--mono)}
 .paper h3{font-size:16.5px;line-height:1.45;letter-spacing:-.015em}
-.paper h3 span{display:inline-block}
 .paper h3 a{color:var(--ink)}
 .paper h3 a:hover{color:var(--primary)}
 .paper-authors{margin-top:7px;font-size:14px;line-height:1.65;text-wrap:pretty}
