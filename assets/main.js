@@ -39,14 +39,14 @@ for (const button of methods) {
   button.addEventListener('click', event => {
     const image = button.querySelector('img')
     const focus = event.target === image ? event.offsetX / image.clientWidth : 0
-    viewer.querySelector('h2').textContent = button.dataset.method + ' · Figure 2'
-    figure.dataset.method = button.dataset.method
+    viewer.querySelector('h2').textContent = button.dataset.method + ' · Figure ' + button.dataset.figure
+    figure.dataset.panels = button.dataset.panels
     figure.src = image.src
     figure.alt = image.alt
     viewer.showModal()
     const mobile = matchMedia('(max-width: 680px)').matches
-    const panels = figure.dataset.method === 'STAR' ? 3 : 2
-    sizeFigure(mobile, mobile ? Math.round(focus * (panels - 1)) / (panels - 1) : 0)
+    const panels = Number(button.dataset.panels)
+    sizeFigure(mobile, mobile && panels > 1 ? Math.round(focus * (panels - 1)) / (panels - 1) : 0)
   })
 }
 zoom.addEventListener('click', toggleZoom)

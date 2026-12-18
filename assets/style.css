@@ -549,7 +549,7 @@ body:has(dialog[open]){overflow:hidden}
 #figure-window.enlarged img{width:auto;max-height:none;cursor:zoom-out}
 @media(max-width:680px){
  #figure-window.enlarged img{width:min(1320px,265%)}
- #figure-window.enlarged img[data-method="SWS"]{width:min(1320px,225%)}
+ #figure-window.enlarged img[data-panels="2"]{width:min(1320px,225%)}
 }
 .cvbar{display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);padding:8px 21px 8px 30px;z-index:1}
 .cvbar button{min-height:44px}
@@ -630,20 +630,22 @@ body:has(dialog[open]){overflow:hidden}
  body:has(dialog[open]) .frame{display:none}
  dialog[open]{position:static;display:block;inset:auto;width:auto;max-height:none;box-shadow:none;margin:0;overflow:visible;border:none}
  dialog::backdrop{display:none}
- .cvbody{padding:0;font-size:10pt;line-height:1.48}
+ .cvbody{padding:0;font-size:10pt;line-height:1.4}
  .cvbody .emails{margin:2px 0}
  .cvbody .cv-links{margin-bottom:6px}
  .cvbody .cv-links a{line-height:1.75}
  .cvbody .bio p+p{margin-top:7px}
  .cvbody .interests{margin-top:5px}
  .cvbody .interests li+li{margin-top:3px}
- .cvbody .part{margin-top:18px}
+ .cvbody .part{margin-top:15px}
  .cvbody .part h2{font-size:21px;margin-bottom:11px}
  .cvbody .paper h3,.cvbody .row h3{font-size:14px}
  .cvbody .paper-authors,.cvbody .entries p,.cvbody .entries .detail{font-size:12.5px;line-height:1.5}
- .cvbody .paper+.paper{margin-top:9px;padding-top:11px}
- .cvbody .entries li:not(:first-child){padding-top:11px}
- .cvbody .entries li:not(:last-child){padding-bottom:11px}
+ .cvbody .paper-authors{margin-top:3px}
+ .cvbody .paper-actions{margin-top:2px}
+ .cvbody .paper+.paper{margin-top:8px;padding-top:8px}
+ .cvbody .entries li:not(:first-child){padding-top:8px}
+ .cvbody .entries li:not(:last-child){padding-bottom:8px}
  .entries li{break-inside:avoid}
 }
 .entries li{display:grid;grid-template-columns:102px minmax(0,1fr);gap:20px;align-items:center}
