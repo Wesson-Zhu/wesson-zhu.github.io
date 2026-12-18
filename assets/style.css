@@ -455,7 +455,6 @@ button:active{transform:translateY(1px)}
 .social a:hover span,.cv-links a:hover span{transform:translate(2px,-2px)}
 .visitor-map{grid-column:1/-1;margin:11px 0 0;padding-top:13px;border-top:1px solid var(--rule);text-align:center}
 .visitor-map figcaption{font-size:12px;line-height:1.5;color:var(--soft)}
-.visitor-map svg{display:block;width:min(200px,100%);height:auto;margin:9px auto 0;color:var(--primary)}
 main{min-width:0;padding:37px 39px 33px}
 .bio{text-wrap:pretty}
 .beyond p{text-wrap:balance}
@@ -600,7 +599,6 @@ body:has(dialog[open]){overflow:hidden}
  .identity .emails{grid-area:3/1/4/3;flex-direction:column;margin:1px 0 4px;line-height:2.25}
  .social{grid-area:4/1/5/3;justify-content:flex-start;gap:18px;align-self:center}
  .social button{min-width:32px}
- .visitor-map svg{width:178px;margin-top:6px}
  main{padding:24px 20px}
  .bio,.beyond p,.news ul{font-size:14px}
  .news li{column-gap:12px}
@@ -675,3 +673,15 @@ body:has(dialog[open]){overflow:hidden}
 @media print{
  .entries li{grid-template-columns:28mm minmax(0,1fr);gap:5mm}
 }
+
+.visitor-map figcaption a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ceced2}
+.visitor-map figcaption a:hover{color:var(--primary);background-size:0}
+.map-link{display:block;width:min(200px,100%);margin:9px auto 0;font-size:12px}
+.map-link img{display:block;width:100%;height:auto}
+.map-link:has(img):hover{background-size:0}
+.privacy{width:min(680px,calc(100% - 32px));margin:6vh auto}
+.privacy h1,.privacy h2{font:500 28px/1.25 var(--serif);margin:26px 0 10px}
+.privacy h1{font-size:36px}
+.privacy p+p{margin-top:14px}
+.privacy p{overflow-wrap:anywhere}
+@media(max-width:680px){.map-link{width:min(178px,100%);margin-top:6px}}

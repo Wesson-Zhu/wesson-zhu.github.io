@@ -1,4 +1,25 @@
 const cv = document.getElementById('cv')
+const frame = document.querySelector('.frame')
+const visitorMap = frame.querySelector('.visitor-map')
+const singleColumn = matchMedia('(max-width: 860px)')
+function placeVisitorMap() {
+  const container = frame.querySelector(singleColumn.matches ? 'main' : '.identity')
+  if (visitorMap.parentElement !== container) container.append(visitorMap)
+}
+placeVisitorMap()
+singleColumn.addEventListener('change', placeVisitorMap)
+
+const mapLink = visitorMap.querySelector('.map-link')
+const mapImage = mapLink.querySelector('img')
+const skipMap = () => { mapLink.textContent = 'View visitor statistics ↗' }
+if (location.hostname === 'wxzhu.me' && navigator.globalPrivacyControl !== true && navigator.doNotTrack !== '1') {
+  mapImage.addEventListener('error', skipMap, {once: true})
+  mapImage.src = mapImage.dataset.src
+} else {
+  skipMap()
+}
+
+
 const viewer = document.getElementById('figure-viewer')
 const figureWindow = document.getElementById('figure-window')
 const figure = figureWindow.querySelector('img')
