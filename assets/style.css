@@ -449,10 +449,19 @@ button:active{transform:translateY(1px)}
 .emails{display:flex;flex-direction:column;align-items:center;margin-top:14px;font:500 12.5px/2 var(--mono)}
 .emails a{color:var(--body);white-space:nowrap}
 .cvbody .emails{flex-direction:row;flex-wrap:wrap;justify-content:flex-start;gap:0 22px;margin:6px 0 3px}
-.social,.cv-links{display:flex;justify-content:center;align-items:center;gap:14px;font-weight:500;font-size:13px;margin:17px 0 8px}
-.social a,.social button,.cv-links a{line-height:2.3;white-space:nowrap}
-.social a span,.cv-links a span{font:14px/1 Arial,sans-serif;display:inline-block;transition:transform .16s}
-.social a:hover span,.cv-links a:hover span{transform:translate(2px,-2px)}
+.social{display:flex;align-items:center;justify-content:center;gap:10px;margin:10px 0 11px}
+.social a,.social button{display:grid;place-items:center;width:44px;height:44px;background:none}
+.social button{font:650 16px/1 var(--sans);letter-spacing:-.035em}
+.social a{position:relative}
+.social .external,.cv-links svg{display:none}
+@media screen{
+ .social .profile-name{position:absolute;top:calc(100% + 2px);left:50%;transform:translateX(-50%);font:500 12px/1.35 var(--sans);white-space:nowrap;padding:3px 8px;border-radius:4px;background:var(--ink);color:var(--paper);pointer-events:none;opacity:0;transition:opacity .15s}
+ .social a:focus-visible .profile-name{opacity:1}
+}
+@media screen and (hover:hover){
+ .social a:hover .profile-name{opacity:1}
+ .social a:hover,.social button:hover{color:#762433}
+}
 .visitor-map{grid-column:1/-1;margin:11px 0 0;padding-top:13px;border-top:1px solid var(--rule);text-align:center}
 .visitor-map figcaption{font-size:12px;line-height:1.5;color:var(--soft)}
 main{min-width:0;padding:37px 39px 33px}
@@ -528,11 +537,11 @@ main{min-width:0;padding:37px 39px 33px}
 .detail{font-size:13.5px;line-height:1.7;color:var(--soft);text-wrap:pretty}
 .detail a{color:inherit;text-decoration:underline;text-decoration-color:#ceced2;text-underline-offset:3px}
 .bio a,.bio p:first-child strong{white-space:nowrap}
-a,.social button{
+a{
  background-image:linear-gradient(currentColor,currentColor);background-position:0 96%;background-size:0 1px;background-repeat:no-repeat;
  transition:background-size .19s ease,color .16s ease
 }
-a:hover,.social button:hover{color:var(--primary);background-size:100% 1px}
+a:hover{color:var(--primary);background-size:100% 1px}
 .detail a:hover{text-decoration-color:var(--primary);background-size:0}
 dialog{border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 60px #0c142729;padding:0;width:min(740px,92vw);max-width:none;max-height:88dvh;background:var(--paper);color:var(--body);overscroll-behavior:contain}
 dialog::backdrop{background:#09102166}
@@ -557,7 +566,10 @@ body:has(dialog[open]){overflow:hidden}
 .cvbody{padding:32px 36px}
 #cvtitle{font:500 34px/1.25 var(--serif);letter-spacing:-.035em}
 #cvtitle span{font-size:21px;font-weight:600;letter-spacing:.04em;margin-left:7px}
-.cv-links{justify-content:flex-start;margin:0 0 15px}
+.cv-links{display:flex;align-items:center;gap:14px;margin:0 0 15px;font-size:13px;font-weight:500}
+.cv-links a{line-height:2.3;white-space:nowrap}
+.cv-links .external{font:14px/1 Arial,sans-serif;display:inline-block;transition:transform .16s}
+.cv-links a:hover .external{transform:translate(2px,-2px)}
 @keyframes enter{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:no-preference){.frame{animation:enter .38s ease-out}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -565,7 +577,6 @@ body:has(dialog[open]){overflow:hidden}
  .frame{width:calc(100% - 44px);grid-template-columns:240px minmax(0,1fr);gap:24px;padding-top:25px}
  .identity{top:25px;padding:24px 15px 15px}
  .identity h1{font-size:34px}
- .social{gap:10px;font-size:12.5px}
  main{padding:27px 28px}
 }
 @media(max-height:740px){.identity{position:static}}
@@ -578,7 +589,6 @@ body:has(dialog[open]){overflow:hidden}
  .identity h1 span{display:inline;margin-left:6px;font-size:18px}
  .role{margin-top:6px}
  .social{grid-area:1/3;justify-content:flex-end;margin:0}
- .social button,.social a{min-height:44px;display:flex;align-items:center;justify-content:center;gap:4px}
  .affiliation{grid-area:2/2;margin:0;line-height:1.6;font-size:13px}
  .identity .emails{grid-area:3/2/4/4;align-items:flex-start;margin-top:9px;flex-direction:row;flex-wrap:wrap;gap:0 18px}
  .visitor-map{margin-top:24px;padding-top:20px}
@@ -597,8 +607,7 @@ body:has(dialog[open]){overflow:hidden}
  .affiliation>span{display:flex;flex-flow:row wrap;gap:2px 15px}
  .affiliation>span>span{gap:6px}
  .identity .emails{grid-area:3/1/4/3;flex-direction:column;margin:1px 0 4px;line-height:2.25}
- .social{grid-area:4/1/5/3;justify-content:flex-start;gap:18px;align-self:center}
- .social button{min-width:32px}
+ .social{grid-area:4/1/5/3;justify-content:flex-start;align-self:center;margin-left:-11px}
  main{padding:24px 20px}
  .bio,.beyond p,.news ul{font-size:14px}
  .news li{column-gap:12px}
@@ -626,7 +635,8 @@ body:has(dialog[open]){overflow:hidden}
  body,html{background:white;overflow:visible!important}
  .frame{width:100%;display:block;padding:0}
  .identity,main{border:0;position:static;padding:0;box-shadow:none}
- .portrait,.social button,.visitor-map,.news,.beyond,.cvbar,.skip{display:none}
+ .portrait,.social button,.social svg,.visitor-map,.news,.beyond,.cvbar,.skip{display:none}
+ .social a{display:inline;width:auto;height:auto}
  body:has(dialog[open]) .frame{display:none}
  dialog[open]{position:static;display:block;inset:auto;width:auto;max-height:none;box-shadow:none;margin:0;overflow:visible;border:none}
  dialog::backdrop{display:none}
