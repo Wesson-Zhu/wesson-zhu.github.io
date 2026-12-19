@@ -659,11 +659,13 @@ body:has(dialog[open]){overflow:hidden}
  .entries li{break-inside:avoid}
 }
 .entries li{display:grid;grid-template-columns:102px minmax(0,1fr);gap:20px;align-items:center}
-.crests{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+.crests{display:flex;align-items:center;justify-content:center;gap:10px}
 .mark{display:block;width:52px;aspect-ratio:1}
 .mark img{display:block;width:100%;height:auto}
-.crests .seu:not(:only-child){width:45px}
-.mark.monash{aspect-ratio:1024/312;width:102px}
+.crests .seu:not(:only-child){width:47px}
+/* Show the shield at the left of the 395 × 116 monochrome logo. */
+.mark.monash{width:43px;aspect-ratio:102/116;overflow:hidden}
+.mark.monash img{width:auto;max-width:none;height:100%}
 .mark.jlu{border-radius:50%;overflow:hidden}
 .mark.jlu img{transform:translate(-1%,-.7%) scale(1.096)}
 @media screen and (max-width:680px){
@@ -675,7 +677,8 @@ body:has(dialog[open]){overflow:hidden}
  .study p,.study .detail{grid-column:1/-1}
  .entries li:first-child .crests{grid-row:1/3}
  .entries li:first-child .study p{grid-column:1;grid-row:2}
- .crests .seu:not(:only-child){width:38px}
+ .crests .seu:not(:only-child){width:36px}
+ .mark.monash{width:33px}
  .entries li:first-child .detail{margin-top:3px}
 }
 @media screen and (max-width:370px){
