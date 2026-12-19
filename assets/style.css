@@ -707,9 +707,10 @@ body:has(dialog[open]){overflow:hidden}
   #publications .paper-actions :is(a,button):hover{filter:brightness(.87)}
   #publications .paper-actions button[aria-expanded=true] span{background:#762433}
   :root{--mast:66px;--gap-top:28px;--fade:36px;scroll-padding-top:calc(var(--mast) + var(--fade) + 8px)}
+  :root:has(.masthead){overscroll-behavior-y:none}
   .skip:focus{z-index:30}
   .masthead{
-    position:sticky;top:0;z-index:20;display:block;
+    position:fixed;inset:0 0 auto;z-index:20;display:block;
     height:var(--mast);border-bottom:1px solid var(--line);
     background:rgba(255,255,255,.96);
     -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)
@@ -737,7 +738,7 @@ body:has(dialog[open]){overflow:hidden}
     transform:translateX(var(--left,0)) scaleX(var(--length,0))
   }
   .nav-ready .nav-marker{transition:transform .36s cubic-bezier(.2,.8,.24,1)}
-  .frame{padding-top:var(--gap-top);padding-bottom:clamp(30px,6vh,68px);animation:none}
+  .frame{padding-top:calc(var(--mast) + var(--gap-top));padding-bottom:clamp(30px,6vh,68px);animation:none}
   .frame>main{position:relative;isolation:isolate}
   .frame>main>.part{margin-top:42px}
   .frame>main>.part.is-current h2{color:var(--primary)}
