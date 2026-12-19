@@ -18,10 +18,24 @@
 <meta property="og:image:alt" content="Wenxuan Zhu, PhD candidate at Southeast University and Monash University">
 <meta name="twitter:card" content="summary_large_image">
 <title>Wenxuan Zhu · 朱文轩</title>
-<link rel="stylesheet" href="assets/style.css?v=5">
+<link rel="stylesheet" href="assets/style.css?v=7">
 </head>
 <body>
 <a class="skip" href="#bio">Skip to introduction</a>
+<div class="masthead">
+  <div class="mast-inner">
+    <a class="home-name" href="#bio" aria-label="Wenxuan Zhu, back to top">Wenxuan Zhu</a>
+    <nav class="section-nav" aria-label="Page sections">
+      <a href="#bio" aria-current="location">About</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#education">Education</a>
+      <a href="#service">Service</a>
+      <a href="#beyond-research">More</a>
+      <span class="nav-marker" aria-hidden="true"></span>
+    </nav>
+  </div>
+</div>
 <div class="frame">
 <header class="identity">
   <div class="portrait"><img src="assets/images/avatar.webp" width="1206" height="1200" alt=""></div>
@@ -62,8 +76,9 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
   </figure>
 </header>
 <main>
-  <div class="bio" id="bio" tabindex="-1">
-    <p>I am a PhD candidate in the joint program between <strong>Southeast University</strong> and <strong>Monash University</strong>, advised by <a href="https://yxpalmweb.github.io/">Xu Yang</a>, <a href="https://palm.seu.edu.cn/xgeng/">Xin Geng</a>, and <a href="https://research.monash.edu/en/persons/lizhen-qu/">Lizhen Qu</a>.</p>
+  <section class="bio part" id="bio" tabindex="-1">
+    <h2>About Me</h2>
+    <p>I am a joint PhD candidate at <strong>Southeast University</strong> and <strong>Monash University</strong>. I am supervised by <a href="https://yxpalmweb.github.io/">Xu Yang</a> and <a href="https://palm.seu.edu.cn/xgeng/">Xin Geng</a> at Southeast University, and <a href="https://research.monash.edu/en/persons/lizhen-qu/">Lizhen Qu</a> at Monash University.</p>
     <p>My research focuses on <strong>data-centric training of large language models</strong>. I am interested in understanding how training data shapes model capabilities and how we can train better models with limited data and compute.</p>
     <p>My current research spans three areas.</p>
     <ul class="interests">
@@ -72,7 +87,7 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
       <li><strong>Reasoning and generalization</strong> — Curating training data that helps models acquire transferable reasoning skills.</li>
     </ul>
     <p class="collaboration">If you’d like to collaborate on datasets, benchmarks, or model evaluation, feel free to <a href="mailto:wenxuan.zhu@seu.edu.cn">contact me</a>.</p>
-  </div>
+  </section>
   <section class="part news" id="news">
     <h2>News</h2>
     <ul>
@@ -94,8 +109,8 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
         <h3><a href="https://openreview.net/forum?id=xreLSorBR8" target="_blank" rel="noopener noreferrer">Rethinking Targeted Data Selection for Instruction Tuning: Balancing Target Specialization and Cross-Task Utility</a></h3>
         <p class="paper-authors"><strong>Wenxuan Zhu</strong>, <span>Shiyu Xia</span>, <span>Taoran Zhang</span>, <span>Jiaze Xu</span>, <span>Chang Liu</span>, <span>Xu Yang</span>, <span>Lizhen Qu</span>, <span>Xin Geng</span></p>
         <div class="paper-actions">
-          <a href="https://openreview.net/forum?id=xreLSorBR8" target="_blank" rel="noopener noreferrer">OpenReview <span aria-hidden="true">↗</span></a>
-          <a href="https://openreview.net/pdf?id=xreLSorBR8" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+          <a href="https://openreview.net/forum?id=xreLSorBR8" target="_blank" rel="noopener noreferrer">OpenReview</a>
+          <a href="https://openreview.net/pdf?id=xreLSorBR8" target="_blank" rel="noopener noreferrer">PDF</a>
           <button type="button" data-panel="citation" aria-expanded="false">BibTeX</button>
         </div>
         <div class="paper-extra" data-content="citation" hidden>
@@ -123,8 +138,8 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
         <h3><a href="https://openreview.net/forum?id=jJ7ZiV00I4" target="_blank" rel="noopener noreferrer">Rethinking Directional Constraints in Continual Learning through Spectral Capacity</a></h3>
         <p class="paper-authors"><span>Longhua Li</span>, <span>Jiaze Xu</span>, <span>Junhao Lv</span>, <strong>Wenxuan Zhu</strong>, <span>Lei Qi</span>, <span>Xin Geng</span></p>
         <div class="paper-actions">
-          <a href="https://openreview.net/forum?id=jJ7ZiV00I4" target="_blank" rel="noopener noreferrer">OpenReview <span aria-hidden="true">↗</span></a>
-          <a href="https://openreview.net/pdf?id=jJ7ZiV00I4" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
+          <a href="https://openreview.net/forum?id=jJ7ZiV00I4" target="_blank" rel="noopener noreferrer">OpenReview</a>
+          <a href="https://openreview.net/pdf?id=jJ7ZiV00I4" target="_blank" rel="noopener noreferrer">PDF</a>
           <button type="button" data-panel="citation" aria-expanded="false">BibTeX</button>
         </div>
         <div class="paper-extra" data-content="citation" hidden>
@@ -152,10 +167,10 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
         <h3><a href="https://www.ijcai.org/proceedings/2024/581" target="_blank" rel="noopener noreferrer">Exploring Learngene via Stage-wise Weight Sharing for Initializing Variable-sized Models</a></h3>
         <p class="paper-authors"><span>Shi-Yu Xia</span>, <strong>Wenxuan Zhu</strong>, <span>Xu Yang</span>, <span>Xin Geng</span></p>
         <div class="paper-actions">
-          <a href="https://www.ijcai.org/proceedings/2024/581" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
-          <a href="https://www.ijcai.org/proceedings/2024/0581.pdf" target="_blank" rel="noopener noreferrer">PDF <span aria-hidden="true">↗</span></a>
-          <a href="https://arxiv.org/abs/2404.16897" target="_blank" rel="noopener noreferrer">arXiv <span aria-hidden="true">↗</span></a>
-          <a href="https://github.com/eddiexia98/SWS" target="_blank" rel="noopener noreferrer">Code <span aria-hidden="true">↗</span></a>
+          <a href="https://www.ijcai.org/proceedings/2024/581" target="_blank" rel="noopener noreferrer">Paper</a>
+          <a href="https://www.ijcai.org/proceedings/2024/0581.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+          <a href="https://arxiv.org/abs/2404.16897" target="_blank" rel="noopener noreferrer">arXiv</a>
+          <a href="https://github.com/eddiexia98/SWS" target="_blank" rel="noopener noreferrer">Code</a>
           <button type="button" data-panel="citation" aria-expanded="false">BibTeX</button>
         </div>
         <div class="paper-extra" data-content="citation" hidden>
@@ -229,6 +244,15 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
       </li>
     </ol>
   </section>
+  <section class="part service" id="service">
+    <h2>Academic Service</h2>
+    <ul>
+      <li><strong>Reviewer</strong>, International Conference on Learning Representations (ICLR), 2026, 2027</li>
+      <li><strong>Reviewer</strong>, International Conference on Machine Learning (ICML), 2026</li>
+      <li><strong>Reviewer</strong>, AAAI Conference on Artificial Intelligence (AAAI), 2025</li>
+      <li><strong>Reviewer</strong>, Conference on Neural Information Processing Systems (NeurIPS), 2024</li>
+    </ul>
+  </section>
   <section class="part beyond" id="beyond-research">
     <h2>Beyond Research</h2>
     <p>I enjoy playing video games, especially <span>first-person</span> shooters (FPS). <span>I’ve reached</span> <strong>Immortal 2</strong> in VALORANT and <strong>Master</strong> in <span>Apex Legends</span>.</p>
@@ -254,6 +278,6 @@ License in assets/logos/CIRCLE-FLAGS-LICENSE.txt
   </div>
   <div id="figure-window" tabindex="0"><img alt=""></div>
 </dialog>
-<script src="assets/main.js"></script>
+<script src="assets/main.js?v=2"></script>
 </body>
 </html>
